@@ -335,53 +335,33 @@
       background: var(--danger-bg);
     }
 
-    /* ==================== COLLAPSIBLE METADATA ==================== */
-    .meta-details {
+    /* ==================== VISIBLE PATIENT METADATA CARD ==================== */
+    .meta-card {
       background: var(--bg-card);
       border: 2px solid var(--border);
       border-radius: var(--radius);
+      padding: 20px 22px;
       margin-bottom: 20px;
       box-shadow: var(--shadow);
-      overflow: hidden;
     }
 
-    .meta-summary {
-      padding: 16px 20px;
-      font-weight: 700;
-      font-size: 1rem;
+    .meta-card-title {
+      margin: 0 0 4px;
+      font-size: 1.12rem;
+      font-weight: 800;
       color: var(--primary-dark);
-      cursor: pointer;
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      min-height: 56px;
     }
 
-    .meta-summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .meta-summary::after {
-      content: "▼ Mostrar / Ocultar";
-      font-size: 0.85rem;
+    .meta-card-desc {
+      margin: 0 0 14px;
+      font-size: 0.9rem;
       color: var(--text-muted);
-    }
-
-    .meta-details[open] .meta-summary::after {
-      content: "▲ Ocultar";
-    }
-
-    .meta-body {
-      padding: 4px 20px 20px;
-      border-top: 1px solid var(--border);
     }
 
     .meta-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
       gap: 16px;
-      margin-top: 12px;
     }
 
     .field-group label {
@@ -913,15 +893,10 @@
       border-bottom: 3px solid #1e3a8a;
       padding-bottom: 14px;
       margin-bottom: 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      flex-wrap: wrap;
-      gap: 12px;
     }
 
     .rep-header h1 {
-      margin: 0;
+      margin: 2px 0 6px;
       font-size: 1.55rem;
       color: #1e3a8a;
     }
@@ -934,15 +909,41 @@
       letter-spacing: 0.04em;
     }
 
+    .rep-header-meta {
+      font-size: 0.9rem;
+      color: #475569;
+    }
+
     .rep-patient-box {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 10px 20px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 24px;
       background: #f8fafc;
       border: 1px solid #cbd5e1;
       border-radius: 8px;
       padding: 14px 18px;
       margin-bottom: 22px;
+    }
+
+    @media (max-width: 580px) {
+      .rep-patient-box {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .rep-patient-box > div {
+      min-width: 0;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+
+    .handwrite-line {
+      display: inline-block;
+      width: 100%;
+      max-width: 340px;
+      height: 1.25em;
+      border-bottom: 1.5px solid #475569;
+      vertical-align: bottom;
     }
 
     .rep-summary-cards {
@@ -1093,6 +1094,9 @@
         box-shadow: none;
         padding: 0;
       }
+      .rep-patient-box {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
       .rep-section-title {
         page-break-after: avoid;
       }
@@ -1163,31 +1167,29 @@
         </div>
       </header>
 
-      <!-- Collapsible Optional Metadata (Reduces initial visual clutter) -->
-      <details class="meta-details">
-        <summary class="meta-summary">📝 Añadir nombre o fecha para el informe PDF (opcional — puede rellenarse a mano)</summary>
-        <div class="meta-body">
-          <div class="meta-grid">
-            <div class="field-group">
-              <label for="patient-name">Nombre, iniciales o código de paciente</label>
-              <input type="text" id="patient-name" placeholder="Dejar vacío para escribir a mano en el PDF" autocomplete="off">
-              <div class="field-hint">No se envía a ningún servidor; solo aparece en su PDF.</div>
-            </div>
-            <div class="field-group">
-              <label for="eval-date">Fecha de evaluación</label>
-              <input type="date" id="eval-date">
-            </div>
-            <div class="field-group">
-              <label for="eval-context">Modalidad</label>
-              <select id="eval-context">
-                <option value="Evaluación en consulta médica">Evaluación en consulta médica</option>
-                <option value="Autoevaluación previa a revisión anual">Autoevaluación previa a revisión anual</option>
-                <option value="Seguimiento funcional personal">Seguimiento funcional personal</option>
-              </select>
-            </div>
+      <!-- Visible Patient Metadata Card -->
+      <section class="meta-card" aria-labelledby="meta-heading">
+        <h2 class="meta-card-title" id="meta-heading">📝 Datos para el informe PDF (opcional)</h2>
+        <p class="meta-card-desc">Puede anotar su nombre ahora para que salga impreso en el informe o dejarlo en blanco para escribirlo a mano. No se envía a ningún servidor.</p>
+        <div class="meta-grid">
+          <div class="field-group">
+            <label for="patient-name">Nombre, iniciales o código de paciente</label>
+            <input type="text" id="patient-name" placeholder="Opcional (ej. María G. o dejar vacío)" autocomplete="off">
+          </div>
+          <div class="field-group">
+            <label for="eval-date">Fecha de evaluación</label>
+            <input type="date" id="eval-date">
+          </div>
+          <div class="field-group">
+            <label for="eval-context">Modalidad</label>
+            <select id="eval-context">
+              <option value="Evaluación en consulta médica">Evaluación en consulta médica</option>
+              <option value="Autoevaluación previa a revisión anual">Autoevaluación previa a revisión anual</option>
+              <option value="Seguimiento funcional personal">Seguimiento funcional personal</option>
+            </select>
           </div>
         </div>
-      </details>
+      </section>
 
       <!-- View Mode Switcher -->
       <div class="view-switcher" role="region" aria-label="Modo de presentación del cuestionario">
@@ -1859,7 +1861,9 @@
 
     function buildAndShowReport() {
       const patientNameRaw = document.getElementById("patient-name").value.trim();
-      const patientDisplay = patientNameRaw ? escapeHTML(patientNameRaw) : "________________________________________";
+      const patientDisplay = patientNameRaw
+        ? escapeHTML(patientNameRaw)
+        : `<span class="handwrite-line" aria-label="Espacio para rellenar a mano"></span>`;
       const evalDateDisplay = formatDateES(document.getElementById("eval-date").value);
       const contextDisplay = escapeHTML(document.getElementById("eval-context").value);
 
@@ -1909,21 +1913,18 @@
 
       let html = `
         <div class="rep-header">
-          <div>
-            <div class="rep-tag">Evaluación Estandarizada de Capacidad Funcional</div>
-            <h1>INFORME CLÍNICO — CUESTIONARIO FUNCAP55</h1>
-          </div>
-          <div style="text-align: right; font-size: 0.88rem; color: #475569;">
-            <strong>Escala:</strong> 0,00 a 6,00 puntos<br>
-            <strong>Referencia:</strong> Sommerfelt et al. (2023, 2024)
+          <div class="rep-tag">Evaluación Estandarizada de Capacidad Funcional</div>
+          <h1>INFORME CLÍNICO — CUESTIONARIO FUNCAP55</h1>
+          <div class="rep-header-meta">
+            <strong>Escala:</strong> 0,00 a 6,00 puntos &nbsp;·&nbsp; <strong>Referencia:</strong> Sommerfelt et al. (2023, 2024)
           </div>
         </div>
 
         <div class="rep-patient-box">
-          <div><strong>Paciente / Evaluado/a:</strong> ${patientDisplay}</div>
-          <div><strong>Fecha de evaluación:</strong> ${evalDateDisplay}</div>
-          <div><strong>Modalidad:</strong> ${contextDisplay}</div>
-          <div><strong>Ítems computados:</strong> ${totalApplicableCount} de 55${p39NotApplicable ? " (P39 excluido por protocolo)" : ""}</div>
+          <div><strong>Paciente / Evaluado/a:</strong><br>${patientDisplay}</div>
+          <div><strong>Fecha de evaluación:</strong><br>${evalDateDisplay}</div>
+          <div><strong>Modalidad:</strong><br>${contextDisplay}</div>
+          <div><strong>Ítems computados:</strong><br>${totalApplicableCount} de 55${p39NotApplicable ? " (P39 excluido por protocolo)" : ""}</div>
         </div>
 
         <div class="rep-summary-cards">
