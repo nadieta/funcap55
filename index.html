@@ -219,3 +219,2000 @@
     .domain-pill.complete.current {
       background: var(--success);
       color: #ffffff;
+    }
+
+    /* ==================== HEADER & NOTICES ==================== */
+    .header-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-top: 8px solid var(--primary-dark);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .header-title {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      color: var(--primary-dark);
+      line-height: 1.25;
+    }
+
+    .header-subtitle {
+      margin: 0 0 18px;
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+
+    .privacy-notice {
+      background: var(--success-bg);
+      border: 2px solid #6bc488;
+      border-left: 7px solid var(--success);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      font-size: 0.95rem;
+      color: #0e3f20;
+    }
+
+    .privacy-notice p {
+      margin: 0 0 8px;
+    }
+
+    .privacy-notice p:last-child {
+      margin-bottom: 0;
+    }
+
+    .toolbar-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 12px 18px;
+      border-radius: 10px;
+      border: 2px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-main);
+      cursor: pointer;
+      min-height: 52px;
+      text-decoration: none;
+      transition: background-color 0.15s, border-color 0.15s;
+    }
+
+    .btn:hover {
+      background: var(--primary-light);
+      border-color: var(--primary);
+    }
+
+    .btn:focus-visible {
+      outline: 4px solid #2563eb;
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary-dark);
+      color: #ffffff;
+      font-size: 1.05rem;
+      padding: 14px 24px;
+      min-height: 58px;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-success {
+      background: var(--success);
+      border-color: #0e4f25;
+      color: #ffffff;
+      font-size: 1.05rem;
+      padding: 14px 24px;
+      min-height: 58px;
+    }
+
+    .btn-success:hover {
+      background: #0e4f25;
+    }
+
+    .btn-danger-outline {
+      color: var(--danger);
+      border-color: #e07a7a;
+      background: var(--bg-card);
+    }
+
+    .btn-danger-outline:hover {
+      background: var(--danger-bg);
+    }
+
+    /* ==================== COLLAPSIBLE METADATA ==================== */
+    .meta-details {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .meta-summary {
+      padding: 16px 20px;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--primary-dark);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 56px;
+    }
+
+    .meta-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .meta-summary::after {
+      content: "▼ Mostrar / Ocultar";
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .meta-details[open] .meta-summary::after {
+      content: "▲ Ocultar";
+    }
+
+    .meta-body {
+      padding: 4px 20px 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .field-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 6px;
+    }
+
+    .field-group input,
+    .field-group select {
+      width: 100%;
+      font-family: inherit;
+      font-size: 1rem;
+      padding: 12px 14px;
+      min-height: 50px;
+      border: 2px solid var(--border-strong);
+      border-radius: 8px;
+      background: #ffffff;
+      color: var(--text-main);
+    }
+
+    .field-hint {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* ==================== VIEW MODE SWITCHER ==================== */
+    .view-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--primary-light);
+      border: 2px solid #9dbbf7;
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      margin-bottom: 20px;
+    }
+
+    .view-switcher-text {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .view-toggle-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .mode-btn {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 10px 16px;
+      min-height: 46px;
+      border-radius: 8px;
+      border: 2px solid var(--primary-dark);
+      background: #ffffff;
+      color: var(--primary-dark);
+      cursor: pointer;
+    }
+
+    .mode-btn.active {
+      background: var(--primary-dark);
+      color: #ffffff;
+    }
+
+    /* ==================== DOMAIN SECTIONS ==================== */
+    .domain-section {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      scroll-margin-top: 76px;
+    }
+
+    .domain-header {
+      background: var(--primary-dark);
+      color: #ffffff;
+      padding: 18px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .domain-step-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    .domain-header h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      line-height: 1.25;
+    }
+
+    .domain-counter {
+      background: #ffffff;
+      color: var(--primary-dark);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 800;
+    }
+
+    .question-card {
+      padding: 24px 22px;
+      border-bottom: 2px solid var(--border);
+      border-left: 7px solid transparent;
+      transition: background-color 0.2s, border-left-color 0.2s;
+    }
+
+    .question-card:last-of-type {
+      border-bottom: none;
+    }
+
+    .question-card.answered-card {
+      border-left-color: var(--success);
+      background-color: #fbfdf9;
+    }
+
+    .question-card.unanswered-highlight {
+      background-color: var(--danger-bg);
+      border-left-color: var(--danger);
+    }
+
+    .question-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .question-status-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .question-card.answered-card .question-status-badge {
+      background: var(--success-bg);
+      color: var(--success);
+      border-color: #6bc488;
+    }
+
+    .question-text {
+      font-weight: 700;
+      font-size: 1.12rem;
+      color: var(--text-main);
+      line-height: 1.4;
+    }
+
+    .q-num {
+      color: var(--primary-dark);
+      font-weight: 900;
+      margin-right: 4px;
+    }
+
+    .help-toggle {
+      flex-shrink: 0;
+      min-width: 48px;
+      height: 48px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 2px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--primary-dark);
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .help-toggle:hover {
+      background: var(--primary-light);
+      border-color: var(--primary);
+    }
+
+    .help-box {
+      display: none;
+      background: var(--primary-light);
+      border: 1px solid #9dbbf7;
+      border-left: 5px solid var(--primary);
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    .help-box.open {
+      display: block;
+    }
+
+    /* ==================== LARGE VISUAL FULL-WIDTH OPTION BUTTONS ==================== */
+    .score-options {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .score-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      min-height: 60px;
+      padding: 12px 16px;
+      border: 2px solid var(--border-strong);
+      border-radius: 12px;
+      background: #ffffff;
+      color: var(--text-main);
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      transition: transform 0.06s, background-color 0.12s, border-color 0.12s;
+    }
+
+    .score-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+
+    .score-btn:active {
+      transform: scale(0.995);
+    }
+
+    .score-btn:focus-visible {
+      outline: 4px solid #2563eb;
+      outline-offset: 2px;
+    }
+
+    /* Semantic visual badge for 0..6 */
+    .opt-badge {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: #ffffff;
+    }
+
+    .badge-0 { background: #475569; }
+    .badge-1 { background: #b91c1c; }
+    .badge-2 { background: #c2410c; }
+    .badge-3 { background: #b45309; }
+    .badge-4 { background: #0f766e; }
+    .badge-5 { background: #1d4ed8; }
+    .badge-6 { background: #15803d; }
+
+    .opt-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .opt-label {
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--text-main);
+    }
+
+    .opt-dots {
+      font-size: 0.78rem;
+      letter-spacing: 2px;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .opt-check {
+      flex-shrink: 0;
+      font-size: 0.9rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: transparent;
+      color: transparent;
+    }
+
+    /* Selected State — Unmistakable High Contrast */
+    .score-btn.selected {
+      background: #13368a;
+      border-color: #0b2259;
+      border-width: 3px;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(19, 54, 138, 0.25);
+    }
+
+    .score-btn.selected .opt-label {
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    .score-btn.selected .opt-dots {
+      color: #bfdbfe;
+    }
+
+    .score-btn.selected .opt-badge {
+      background: #ffffff;
+      color: #13368a;
+    }
+
+    .score-btn.selected .opt-check {
+      background: #22c55e;
+      color: #052e16;
+    }
+
+    .score-btn.disabled-opt {
+      opacity: 0.38;
+      pointer-events: none;
+    }
+
+    /* Special P39 Box */
+    .p39-special {
+      margin-top: 16px;
+      padding: 16px 18px;
+      background: var(--warning-bg);
+      border: 2px solid #f59e0b;
+      border-radius: 10px;
+      font-size: 0.96rem;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      cursor: pointer;
+      font-weight: 700;
+      color: #78350f;
+      min-height: 44px;
+    }
+
+    .checkbox-row input[type="checkbox"] {
+      width: 26px;
+      height: 26px;
+      margin-top: 2px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .sub-checkbox {
+      margin-top: 12px;
+      padding-left: 38px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    /* Domain Footer Navigation (Wizard Mode) */
+    .domain-footer-nav {
+      background: var(--bg-subtle);
+      border-top: 2px solid var(--border);
+      padding: 18px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .domain-warning-inline {
+      width: 100%;
+      background: var(--danger-bg);
+      border: 2px solid #e07a7a;
+      color: var(--danger);
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      display: none;
+    }
+
+    /* Bottom Action Bar */
+    .action-panel {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .validation-msg {
+      display: none;
+      background: var(--danger-bg);
+      border: 2px solid #e07a7a;
+      color: var(--danger);
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+      text-align: left;
+      font-size: 0.98rem;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      z-index: 200;
+      padding: 16px;
+      overflow-y: auto;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      max-width: 740px;
+      width: 100%;
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      gap: 12px;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: var(--primary-dark);
+    }
+
+    .modal-body p, .modal-body li {
+      font-size: 0.96rem;
+      color: var(--text-main);
+    }
+
+    .modal-body ul {
+      padding-left: 20px;
+    }
+
+    .modal-body li {
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: 32px;
+      padding: 20px;
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .site-footer a {
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    /* ==================== REPORT VIEW ==================== */
+    #report-view {
+      display: none;
+    }
+
+    .report-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #1e2430;
+      color: #ffffff;
+      padding: 18px 22px;
+      border-radius: var(--radius);
+      margin-bottom: 20px;
+    }
+
+    .report-paper {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: var(--radius);
+      padding: 36px 40px;
+      box-shadow: var(--shadow);
+      font-size: 15px;
+      line-height: 1.5;
+      color: #1e293b;
+    }
+
+    .rep-header {
+      border-bottom: 3px solid #1e3a8a;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .rep-header h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      color: #1e3a8a;
+    }
+
+    .rep-header .rep-tag {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #475569;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .rep-patient-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px 20px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 22px;
+    }
+
+    .rep-summary-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .rep-kpi {
+      border: 1px solid #cbd5e1;
+      border-left: 5px solid #1e3a8a;
+      border-radius: 8px;
+      padding: 14px 18px;
+      background: #ffffff;
+    }
+
+    .rep-kpi-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #475569;
+      text-transform: uppercase;
+    }
+
+    .rep-kpi-value {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      margin: 4px 0;
+    }
+
+    .rep-kpi-grade {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .grade-severe { background: #fee2e2; color: #991b1b; }
+    .grade-mod-severe { background: #ffedd5; color: #9a3412; }
+    .grade-moderate { background: #fef3c7; color: #92400e; }
+    .grade-mild { background: #dcfce7; color: #166534; }
+
+    .rep-section-title {
+      font-size: 1.15rem;
+      color: #1e3a8a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 6px;
+      margin: 24px 0 12px;
+    }
+
+    table.rep-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+    }
+
+    table.rep-table th,
+    table.rep-table td {
+      border: 1px solid #cbd5e1;
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    table.rep-table th {
+      background: #f1f5f9;
+      color: #1e3a8a;
+      font-weight: 700;
+    }
+
+    table.rep-table td.num-col,
+    table.rep-table th.num-col {
+      text-align: center;
+    }
+
+    .rep-narrative p {
+      margin: 0 0 10px;
+      text-align: justify;
+    }
+
+    .rep-items-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+
+    .rep-domain-items {
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 10px 14px;
+      background: #fcfcfd;
+    }
+
+    .rep-domain-items h4 {
+      margin: 0 0 6px;
+      font-size: 0.94rem;
+      color: #1e3a8a;
+    }
+
+    .rep-item-chip {
+      display: inline-block;
+      margin: 2px 6px 2px 0;
+      padding: 2px 7px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84rem;
+    }
+
+    .rep-footer {
+      margin-top: 26px;
+      padding-top: 12px;
+      border-top: 1px solid #cbd5e1;
+      font-size: 0.82rem;
+      color: #475569;
+    }
+
+    /* Print Styles (A4 Clean PDF) */
+    @media print {
+      html {
+        font-size: 11pt !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+      .no-print,
+      .a11y-bar,
+      #form-view,
+      .sticky-bar,
+      .report-toolbar,
+      .modal-backdrop {
+        display: none !important;
+      }
+      #report-view {
+        display: block !important;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+      }
+      .report-paper {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+      .rep-section-title {
+        page-break-after: avoid;
+      }
+      .rep-domain-items,
+      .rep-kpi,
+      table.rep-table tr {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Visual Comfort & Font Size Bar -->
+  <div class="a11y-bar no-print" role="region" aria-label="Ajustes de lectura y comodidad visual">
+    <div class="a11y-inner">
+      <div class="a11y-group">
+        <span class="a11y-label">Tamaño de letra:</span>
+        <button type="button" class="a11y-btn active" id="font-btn-normal" onclick="setFontSize('normal')">A Normal</button>
+        <button type="button" class="a11y-btn" id="font-btn-large" onclick="setFontSize('large')">A+ Grande</button>
+        <button type="button" class="a11y-btn" id="font-btn-xlarge" onclick="setFontSize('xlarge')">A++ Muy grande</button>
+      </div>
+      <div class="a11y-group">
+        <span class="a11y-label">Pantalla:</span>
+        <button type="button" class="a11y-btn" id="contrast-btn" onclick="toggleContrast()">🌓 Alto contraste</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Progress & Quick Domain Navigation -->
+  <div class="sticky-bar no-print" id="sticky-bar">
+    <div class="sticky-inner">
+      <div class="progress-info" id="progress-text" aria-live="polite">Respondidas: 0 / 55</div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <nav class="domain-nav" aria-label="Saltar a bloque">
+        <button type="button" class="domain-pill current" id="pill-A" onclick="goToDomain('A')" title="Bloque A">A</button>
+        <button type="button" class="domain-pill" id="pill-B" onclick="goToDomain('B')" title="Bloque B">B</button>
+        <button type="button" class="domain-pill" id="pill-C" onclick="goToDomain('C')" title="Bloque C">C</button>
+        <button type="button" class="domain-pill" id="pill-D" onclick="goToDomain('D')" title="Bloque D">D</button>
+        <button type="button" class="domain-pill" id="pill-E" onclick="goToDomain('E')" title="Bloque E">E</button>
+        <button type="button" class="domain-pill" id="pill-F" onclick="goToDomain('F')" title="Bloque F">F</button>
+        <button type="button" class="domain-pill" id="pill-G" onclick="goToDomain('G')" title="Bloque G">G</button>
+        <button type="button" class="domain-pill" id="pill-H" onclick="goToDomain('H')" title="Bloque H">H</button>
+      </nav>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- ==================== FORM VIEW ==================== -->
+    <div id="form-view">
+      <header class="header-card">
+        <h1 class="header-title">Cuestionario de Capacidad Funcional FUNCAP55</h1>
+        <p class="header-subtitle">Evaluación guiada y visual para consulta médica y seguimiento anual</p>
+
+        <div class="privacy-notice" role="region" aria-label="Aviso de privacidad y realización en una sola tirada">
+          <p><strong>🔒 Privacidad total y uso en una sola tirada:</strong></p>
+          <p>• Todo funciona únicamente en su dispositivo: <strong>ningún dato sale de su navegador</strong> ni se guarda en bases de datos. <strong>La creadora de esta página no tiene ningún acceso</strong> a las respuestas ni puede saber quién o cuándo la utiliza.</p>
+          <p>• Al no guardarse nada automáticamente, <strong>hágalo de una sola tirada</strong> (unos 4–7 minutos) y descargue o imprima su informe PDF antes de cerrar.</p>
+        </div>
+
+        <div class="toolbar-buttons">
+          <button type="button" class="btn" onclick="openModal('modal-guide')">❓ ¿Dudas entre dos puntuaciones?</button>
+          <button type="button" class="btn" onclick="openModal('modal-privacy')">🛡️ Privacidad y seguridad técnica</button>
+          <button type="button" class="btn" onclick="openModal('modal-legal')">⚖️ Autoría y licencia CC BY 4.0</button>
+          <button type="button" class="btn btn-danger-outline" onclick="resetAll()">🗑️ Empezar de cero</button>
+        </div>
+      </header>
+
+      <!-- Collapsible Optional Metadata (Reduces initial visual clutter) -->
+      <details class="meta-details">
+        <summary class="meta-summary">📝 Añadir nombre o fecha para el informe PDF (opcional — puede rellenarse a mano)</summary>
+        <div class="meta-body">
+          <div class="meta-grid">
+            <div class="field-group">
+              <label for="patient-name">Nombre, iniciales o código de paciente</label>
+              <input type="text" id="patient-name" placeholder="Dejar vacío para escribir a mano en el PDF" autocomplete="off">
+              <div class="field-hint">No se envía a ningún servidor; solo aparece en su PDF.</div>
+            </div>
+            <div class="field-group">
+              <label for="eval-date">Fecha de evaluación</label>
+              <input type="date" id="eval-date">
+            </div>
+            <div class="field-group">
+              <label for="eval-context">Modalidad</label>
+              <select id="eval-context">
+                <option value="Evaluación en consulta médica">Evaluación en consulta médica</option>
+                <option value="Autoevaluación previa a revisión anual">Autoevaluación previa a revisión anual</option>
+                <option value="Seguimiento funcional personal">Seguimiento funcional personal</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- View Mode Switcher -->
+      <div class="view-switcher" role="region" aria-label="Modo de presentación del cuestionario">
+        <div class="view-switcher-text">📖 Modo de lectura:</div>
+        <div class="view-toggle-group">
+          <button type="button" class="mode-btn active" id="mode-wizard-btn" onclick="setViewMode('wizard')">Por bloques (1 tema cada vez — cansa menos)</button>
+          <button type="button" class="mode-btn" id="mode-all-btn" onclick="setViewMode('all')">Ver las 55 preguntas juntas</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Questions Container -->
+      <main id="questions-container"></main>
+
+      <!-- Bottom Submit Panel (Shown in 'all' mode or at the end) -->
+      <section class="action-panel" id="global-action-panel" style="display: none;">
+        <div class="validation-msg" id="validation-msg" role="alert"></div>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center;">
+          <button type="button" class="btn btn-success" onclick="attemptGenerateReport()">📊 Calcular resultados y generar informe PDF</button>
+          <button type="button" class="btn btn-danger-outline" onclick="resetAll()">🗑️ Limpiar formulario</button>
+        </div>
+      </section>
+
+      <!-- Footer with Attribution -->
+      <footer class="site-footer">
+        <p style="margin-top: 0;">
+          <strong>Autoría del cuestionario y uso no comercial:</strong> El cuestionario <strong>FUNCAP55</strong> y su metodología de puntuación son obra intelectual de <strong>K. Sommerfelt, T. Schei y A. Angelsen (2023, 2024)</strong>, publicados en acceso abierto en <em>Journal of Translational Medicine</em> bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>.
+        </p>
+        <p style="margin-bottom: 0;">
+          Esta página web es una implementación técnica independiente, gratuita y sin ánimo de lucro puesta a disposición únicamente como herramienta de apoyo para facilitar su cumplimentación y cálculo en consulta médica. No se reclama autoría, patente ni titularidad alguna sobre el instrumento original.
+        </p>
+      </footer>
+    </div>
+
+    <!-- ==================== REPORT VIEW ==================== -->
+    <div id="report-view">
+      <div class="report-toolbar no-print">
+        <div>
+          <strong>Informe clínico generado en su dispositivo</strong>
+          <div style="font-size: 0.88rem; color: #cbd5e1;">Pulse el botón verde para imprimir o guardar como PDF.</div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <button type="button" class="btn" onclick="backToForm()">← Volver a revisar respuestas</button>
+          <button type="button" class="btn btn-success" onclick="window.print()">🖨️ Imprimir / Guardar como PDF</button>
+          <button type="button" class="btn btn-danger-outline" onclick="resetAll()">🗑️ Nuevo paciente</button>
+        </div>
+      </div>
+
+      <article class="report-paper" id="report-content"></article>
+    </div>
+  </div>
+
+  <!-- ==================== MODALS ==================== -->
+  <div class="modal-backdrop" id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="title-privacy">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="title-privacy">🛡️ Detalles técnicos de privacidad y seguridad</h3>
+        <button type="button" class="btn" onclick="closeModal('modal-privacy')">Cerrar ✕</button>
+      </div>
+      <div class="modal-body">
+        <p>Esta aplicación ha sido diseñada bajo el principio de <strong>privacidad desde el diseño y cero retención de datos</strong>:</p>
+        <ul>
+          <li><strong>Procesamiento 100 % local en memoria volátil (RAM):</strong> Todo el cálculo de medias, el ajuste del ítem de conducción (P39), la valoración funcional y el gráfico se ejecutan mediante código JavaScript local dentro del navegador del dispositivo del usuario. No existe servidor <em>backend</em>, ni APIs externas, ni bases de datos.</li>
+          <li><strong>Cero persistencia en el equipo:</strong> La página no utiliza <em>cookies</em>, <code>localStorage</code>, <code>sessionStorage</code> ni almacenamiento local de ningún tipo. Las respuestas residen únicamente como variables temporales en la memoria RAM de la pestaña activa y desaparecen por completo al cerrar la pestaña, recargar o pulsar <em>«Empezar de cero»</em>.</li>
+          <li><strong>Bloqueo técnico de comunicaciones salientes (CSP):</strong> El documento incorpora en su cabecera HTML la política <code>Content-Security-Policy: connect-src 'none'; form-action 'none';</code>, que ordena al navegador bloquear cualquier petición de red saliente o envío de formularios una vez descargada la página.</li>
+          <li><strong>Ausencia de telemetría y ceguera de metadatos:</strong> El código no incluye scripts de analítica, contadores ni recursos de terceros. Al distribuirse como una página web estática en GitHub Pages, la plataforma no facilita al creador del repositorio registros de acceso HTTP, direcciones IP ni marcas de tiempo de las visitas a la web publicada, impidiendo conocer quién o cuándo la utiliza.</li>
+          <li><strong>Generación nativa del PDF:</strong> La exportación a PDF se realiza mediante el motor de impresión local del propio navegador (<code>window.print()</code>), sin transmitir datos a servicios externos.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-legal" role="dialog" aria-modal="true" aria-labelledby="title-legal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="title-legal">⚖️ Propiedad intelectual, licencia y exención de titularidad</h3>
+        <button type="button" class="btn" onclick="closeModal('modal-legal')">Cerrar ✕</button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li><strong>Titularidad intelectual original:</strong> Todos los derechos de autoría y propiedad intelectual sobre el diseño psicométrico, los 55 ítems y el sistema de puntuación del <em>Functional Capacity Questionnaire</em> (<strong>FUNCAP55</strong>) pertenecen exclusivamente a sus autores originales: <strong>K. Sommerfelt, T. Schei y A. Angelsen</strong> (<em>Journal of Translational Medicine</em>, 2023; 2024).</li>
+          <li><strong>Referencias científicas oficiales:</strong>
+            <br>1. Sommerfelt, K., Schei, T., &amp; Angelsen, A. (2023). <em>Development and validation of a new tool to assess functional capacity in myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS): FUNCAP55 and FUNCAP27</em>. Journal of Translational Medicine, 21, 764. (<a href="https://doi.org/10.1186/s12967-023-04615-w" target="_blank" rel="noopener noreferrer">DOI: 10.1186/s12967-023-04615-w</a>)
+            <br>2. Sommerfelt, K., Schei, T., &amp; Angelsen, A. (2024). <em>Assessing the temporal stability of functional capacity in patients with myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)</em>. Journal of Translational Medicine, 22, 421. (<a href="https://doi.org/10.1186/s12967-024-05226-3" target="_blank" rel="noopener noreferrer">DOI: 10.1186/s12967-024-05226-3</a>)
+          </li>
+          <li><strong>Marco legal de uso (Licencia CC BY 4.0):</strong> Los artículos y el instrumento original fueron publicados en acceso abierto bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>, la cual autoriza expresamente a traducir, adaptar y desarrollar implementaciones digitales siempre que se cite a los autores originales y no se sugiera aval oficial.</li>
+          <li><strong>Carácter estrictamente gratuito y no oficial:</strong> Esta herramienta se ofrece de forma abierta, gratuita y sin ánimo de lucro ni publicidad. La persona responsable de esta implementación técnica no obtiene beneficio económico alguno, no pretende apropiarse ni patentar el instrumento, ni esta web constituye una versión oficial avalada por los autores del estudio original.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-guide" role="dialog" aria-modal="true" aria-labelledby="title-guide">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="title-guide">❓ Guía rápida de desempate entre puntuaciones (0 a 6)</h3>
+        <button type="button" class="btn" onclick="closeModal('modal-guide')">Cerrar ✕</button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li><strong>Diferencia entre 1 y 2 (Duración del empeoramiento):</strong>
+            <br>Si hacer la actividad provoca una recaída que dura <strong>varios días</strong>, pulse <strong>1</strong>. Si empeora sus síntomas ese mismo día y exige mucho descanso posterior, pero al día siguiente vuelve a su estado habitual, pulse <strong>2</strong>.
+          </li>
+          <li><strong>Diferencia entre 2 y 3 (El umbral de las pausas):</strong>
+            <br>Si la actividad empeora sus síntomas incluso haciéndola despacio, pulse <strong>2</strong>. Si puede hacerla <strong>sin empeorar</strong> siempre que la dosifique y descanse antes o después, pulse <strong>3</strong>.
+          </li>
+          <li><strong>Días buenos frente a capacidad habitual:</strong>
+            <br>Marque lo que puede hacer <strong>de forma habitual</strong>, no lo que logra en un día excepcionalmente bueno a costa de pagarlo después.
+          </li>
+          <li><strong>Uso de ayudas o adaptaciones:</strong>
+            <br>Puntúe su capacidad real usando sus apoyos habituales (por ejemplo, ducharse sentado en un taburete en la pregunta P9).
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const FULL_OPTIONS = [
+      { val: 0, label: "No puedo hacerlo en absoluto", dots: "○○○○○○ · Nivel 0 de 6" },
+      { val: 1, label: "Empeora gravemente mis síntomas durante días", dots: "●○○○○○ · Nivel 1 de 6" },
+      { val: 2, label: "Empeora mis síntomas y requiere mucho descanso posterior", dots: "●●○○○○ · Nivel 2 de 6" },
+      { val: 3, label: "Con moderación, descansando antes o después", dots: "●●●○○○ · Nivel 3 de 6" },
+      { val: 4, label: "Sin empeorar síntomas, pero solo ocasionalmente", dots: "●●●●○○ · Nivel 4 de 6" },
+      { val: 5, label: "Habitualmente sin empeorar, con cierta limitación", dots: "●●●●●○ · Nivel 5 de 6" },
+      { val: 6, label: "Sin ningún problema ni limitación", dots: "●●●●●● · Nivel 6 de 6" }
+    ];
+
+    const DOMAINS = [
+      {
+        id: "A",
+        title: "Bloque A: Actividades en cama",
+        items: [
+          { num: 1, text: "Estar incorporado/a o sentado/a en la cama apoyado/a con almohadas durante 30 minutos.", tip: "Evalúa la tolerancia postural mínima cuando la espalda tiene apoyo completo." },
+          { num: 2, text: "Estar sentado/a al borde de la cama con los pies en el suelo durante 10 minutos.", tip: "Mide el esfuerzo circulatorio al bajar las piernas sin respaldo." },
+          { num: 3, text: "Levantarse de la cama para ir al baño.", tip: "Evalúa el cambio de postura básico y desplazamiento corto dentro del dormitorio." },
+          { num: 4, text: "Comer sentado/a en la cama.", tip: "Mide la coordinación ligera y digestión en posición semiincorporada." },
+          { num: 5, text: "Asearse en la cama o sentado/a al borde de la cama (por ejemplo, cepillarse los dientes o peinarse).", tip: "Evalúa el esfuerzo de brazos sin soporte de espalda." },
+          { num: 6, text: "Girarse en la cama o acomodarse.", tip: "Mide la movilidad básica y fatiga muscular estando tumbado/a." }
+        ]
+      },
+      {
+        id: "B",
+        title: "Bloque B: Autocuidado e higiene",
+        items: [
+          { num: 7, text: "Vestirse y desvestirse por completo.", tip: "Implica agacharse, equilibrio y movimiento continuo de brazos y piernas." },
+          { num: 8, text: "Ducharse de pie.", tip: "Combina estar de pie quieto/a, calor/vapor y levantar los brazos." },
+          { num: 9, text: "Ducharse sentado/a (en taburete o silla de ducha).", tip: "Evalúa la tolerancia al agua caliente y lavado sin tener que estar de pie." },
+          { num: 10, text: "Lavarse y secarse el cabello.", tip: "Mide el cansancio por mantener los brazos levantados por encima del pecho." },
+          { num: 11, text: "Lavarse la cara y las manos en el lavabo.", tip: "Evalúa higiene breve de pie con ligera inclinación." },
+          { num: 12, text: "Prepararse una bebida o un tentempié sencillo (por ejemplo, un café o tostadas).", tip: "Mide una tarea corta y sencilla en la cocina." },
+          { num: 13, text: "Comer sentado/a a la mesa con normalidad.", tip: "Evalúa estar sentado/a erguido/a sin respaldo completo durante 15–25 minutos." },
+          { num: 14, text: "Cortarse las uñas o realizar cuidados personales básicos.", tip: "Requiere postura inclinada y precisión con las manos." }
+        ]
+      },
+      {
+        id: "C",
+        title: "Bloque C: Tareas domésticas",
+        items: [
+          { num: 15, text: "Cocinar una comida completa de pie.", tip: "Combina estar de pie mucho rato, calor, atención y manejo de utensilios." },
+          { num: 16, text: "Limpiar a fondo (aspirar, fregar el suelo o limpiar el baño).", tip: "Esfuerzo físico de intensidad moderada-alta con cambios de postura." },
+          { num: 17, text: "Hacer la cama o cambiar las sábanas.", tip: "Exige doblar la espalda varias veces y movimientos amplios de brazos." },
+          { num: 18, text: "Poner la lavadora, tender o recoger la ropa.", tip: "Evalúa agacharse, cargar ropa húmeda y levantar los brazos al tender." },
+          { num: 19, text: "Cargar con bolsas de la compra o peso moderado (3–5 kg).", tip: "Mide la tolerancia a cargar peso y esfuerzo muscular sostenido." },
+          { num: 20, text: "Realizar tareas domésticas ligeras sentado/a o en intervalos breves (doblar ropa pequeña, ordenar papeles).", tip: "Evalúa tareas suaves que se pueden hacer por partes." },
+          { num: 21, text: "Fregar unos pocos platos o recoger la mesa tras comer.", tip: "Actividad breve de pie con movimiento ligero de brazos." }
+        ]
+      },
+      {
+        id: "D",
+        title: "Bloque D: Estar de pie y movilidad básica",
+        items: [
+          { num: 22, text: "Estar de pie quieto/a durante 5 minutos (por ejemplo, esperando en una fila o en la cocina).", tip: "Prueba directa de intolerancia ortostática al estar quieto/a de pie." },
+          { num: 23, text: "Estar de pie quieto/a durante 15–30 minutos.", tip: "Evalúa la resistencia circulatoria y muscular al estar de pie bastante rato." },
+          { num: 24, text: "Agacharse a recoger algo del suelo o alcanzar estantes bajos/altos.", tip: "Mide cambios bruscos de postura y equilibrio." },
+          { num: 25, text: "Subir o bajar un tramo de escaleras (un piso).", tip: "Esfuerzo físico intenso contra la gravedad en poco tiempo." },
+          { num: 26, text: "Permanecer de pie o en actividad ligera continua durante una hora.", tip: "Evalúa resistencia física continuada dentro de casa." },
+          { num: 27, text: "Pasar de estar tumbado/a o sentado/a a ponerse de pie varias veces seguidas.", tip: "Mide cómo responde el cuerpo ante cambios repetidos de postura." },
+          { num: 28, text: "Mantenerse erguido/a sin apoyo lumbar en una silla estándar durante 30–60 minutos.", tip: "Evalúa el cansancio de la espalda y tolerancia a estar sentado/a rígido/a." }
+        ]
+      },
+      {
+        id: "E",
+        title: "Bloque E: Caminar y movimiento",
+        items: [
+          { num: 29, text: "Caminar dentro de casa de una habitación a otra.", tip: "Desplazamiento mínimo en terreno llano y conocido." },
+          { num: 30, text: "Caminar fuera de casa en terreno llano durante 5–10 minutos (100–300 metros).", tip: "Evalúa caminata corta continua en la calle." },
+          { num: 31, text: "Caminar fuera de casa durante 30 minutos o más, o en pendiente.", tip: "Mide resistencia física sostenida al caminar." },
+          { num: 32, text: "Caminar despacio realizando paradas breves (por ejemplo, en una tienda pequeña).", tip: "Combina caminar lento con pausas cortas de pie." },
+          { num: 33, text: "Moverse por casa realizando recados cotidianos (buscar objetos, abrir la puerta).", tip: "Evalúa desplazamientos cortos repartidos a lo largo del día." },
+          { num: 34, text: "Mantener movilidad básica a lo largo del día sin quedar encamado/a el resto de la jornada.", tip: "Mide el equilibrio energético global del día frente al agotamiento." }
+        ]
+      },
+      {
+        id: "F",
+        title: "Bloque F: Actividades fuera de casa",
+        items: [
+          { num: 35, text: "Hacer la compra en un supermercado.", tip: "Combina caminar, estar de pie, tomar decisiones y luces o ruidos fuertes." },
+          { num: 36, text: "Acudir a una cita médica o gestión presencial fuera de casa.", tip: "Evalúa prepararse, desplazarse, esperar y mantener la atención." },
+          { num: 37, text: "Utilizar el transporte público (trayecto corto en autobús, metro o tren).", tip: "Mide tolerancia al movimiento, ruido, gente y posible falta de asiento." },
+          { num: 38, text: "Viajar en coche como pasajero/a (~30 minutos).", tip: "Evalúa ir sentado/a en un vehículo en movimiento y estímulos visuales." },
+          { num: 39, text: "Conducir un coche (~30 minutos).", tip: "Exige atención continua, reflejos y coordinación. Si no conduce o no tiene carné, marque la casilla amarilla inferior." },
+          { num: 40, text: "Realizar un viaje o desplazamiento de más de 2 horas.", tip: "Mide el cansancio acumulado por un trayecto largo fuera de casa." },
+          { num: 41, text: "Asistir a una actividad de ocio, evento o encuentro social fuera de casa.", tip: "Combina salir de casa, conversar y estímulos del entorno." }
+        ]
+      },
+      {
+        id: "G",
+        title: "Bloque G: Comunicación y vida social",
+        items: [
+          { num: 42, text: "Mantener una conversación breve con una persona (5–10 minutos).", tip: "Evalúa hablar y escuchar en dosis corta." },
+          { num: 43, text: "Mantener una conversación más larga con una persona (30–60 minutos).", tip: "Mide el cansancio mental y postural al conversar durante un rato largo." },
+          { num: 44, text: "Participar en una conversación con varias personas a la vez.", tip: "Exige seguir varios turnos de palabra y filtrar ruido de fondo." },
+          { num: 45, text: "Mantener una conversación telefónica (10–15 minutos).", tip: "Requiere concentración auditiva sin ver gestos ni expresiones." },
+          { num: 46, text: "Recibir visitas en casa (~1 hora).", tip: "Evalúa tolerancia social dentro del propio hogar." },
+          { num: 47, text: "Comunicarse por escrito (mensajes cortos o correos sencillos).", tip: "Mide escribir a ritmo propio sin prisa." }
+        ]
+      },
+      {
+        id: "H",
+        title: "Bloque H: Concentración y actividades cognitivas",
+        items: [
+          { num: 48, text: "Leer un texto breve (un mensaje, noticia corta o página).", tip: "Evalúa atención visual de muy corta duración." },
+          { num: 49, text: "Leer un texto más largo o un libro (30 minutos o más).", tip: "Mide memoria y comprensión lectora sostenida." },
+          { num: 50, text: "Ver televisión, una película o una serie (30–60 minutos).", tip: "Evalúa atención audiovisual continua y tolerancia a cambios de imagen y sonido." },
+          { num: 51, text: "Escuchar radio, pódcast o audiolibro (~30 minutos).", tip: "Mide comprensión auditiva sostenida sin apoyo visual." },
+          { num: 52, text: "Utilizar ordenador, tableta o teléfono móvil.", tip: "Evalúa tolerancia al brillo de pantalla, enfoque visual y manejo digital." },
+          { num: 53, text: "Gestionar asuntos administrativos o financieros (facturas, trámites, documentos).", tip: "Exige concentración, revisar detalles y tomar decisiones." },
+          { num: 54, text: "Realizar una tarea que requiera concentración mental sostenida (~1 hora).", tip: "Mide resistencia mental continua ante información compleja." },
+          { num: 55, text: "Realizar trabajo o estudio mentalmente exigente durante varias horas (media jornada).", tip: "Evalúa capacidad intelectual sostenida durante varias horas seguidas." }
+        ]
+      }
+    ];
+
+    const answers = {};
+    let p39NotApplicable = false;
+    let p39MedicalInability = false;
+    let viewMode = "wizard"; // 'wizard' (1 domain at a time) or 'all' (all 55 on page)
+    let currentDomainIndex = 0;
+
+    function init() {
+      const dateInput = document.getElementById("eval-date");
+      const today = new Date();
+      const yyyy = today.getFullYear();
+      const mm = String(today.getMonth() + 1).padStart(2, "0");
+      const dd = String(today.getDate()).padStart(2, "0");
+      dateInput.value = `${yyyy}-${mm}-${dd}`;
+
+      renderQuestions();
+      applyViewMode();
+      updateProgress();
+    }
+
+    function setFontSize(size) {
+      document.documentElement.classList.remove("font-large", "font-xlarge");
+      document.getElementById("font-btn-normal").classList.remove("active");
+      document.getElementById("font-btn-large").classList.remove("active");
+      document.getElementById("font-btn-xlarge").classList.remove("active");
+
+      if (size === "large") {
+        document.documentElement.classList.add("font-large");
+        document.getElementById("font-btn-large").classList.add("active");
+      } else if (size === "xlarge") {
+        document.documentElement.classList.add("font-xlarge");
+        document.getElementById("font-btn-xlarge").classList.add("active");
+      } else {
+        document.getElementById("font-btn-normal").classList.add("active");
+      }
+    }
+
+    function toggleContrast() {
+      const isHC = document.documentElement.classList.toggle("high-contrast");
+      document.getElementById("contrast-btn").classList.toggle("active", isHC);
+    }
+
+    function setViewMode(mode) {
+      viewMode = mode;
+      document.getElementById("mode-wizard-btn").classList.toggle("active", mode === "wizard");
+      document.getElementById("mode-all-btn").classList.toggle("active", mode === "all");
+      applyViewMode();
+    }
+
+    function applyViewMode() {
+      const globalPanel = document.getElementById("global-action-panel");
+      DOMAINS.forEach((dom, idx) => {
+        const sec = document.getElementById(`dom-${dom.id}`);
+        const footerNav = document.getElementById(`dom-nav-${dom.id}`);
+        if (viewMode === "wizard") {
+          sec.style.display = idx === currentDomainIndex ? "block" : "none";
+          if (footerNav) footerNav.style.display = "flex";
+        } else {
+          sec.style.display = "block";
+          if (footerNav) footerNav.style.display = "none";
+        }
+      });
+
+      globalPanel.style.display = viewMode === "all" ? "block" : "none";
+      updateDomainPillsHighlight();
+    }
+
+    function goToDomain(domId) {
+      const idx = DOMAINS.findIndex(d => d.id === domId);
+      if (idx === -1) return;
+      currentDomainIndex = idx;
+      if (viewMode === "wizard") {
+        applyViewMode();
+        const sec = document.getElementById(`dom-${domId}`);
+        if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        const sec = document.getElementById(`dom-${domId}`);
+        if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    function updateDomainPillsHighlight() {
+      DOMAINS.forEach((dom, idx) => {
+        const pill = document.getElementById(`pill-${dom.id}`);
+        pill.classList.toggle("current", viewMode === "wizard" && idx === currentDomainIndex);
+      });
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById("questions-container");
+      container.innerHTML = "";
+
+      DOMAINS.forEach((domain, domIdx) => {
+        const section = document.createElement("section");
+        section.className = "domain-section";
+        section.id = `dom-${domain.id}`;
+
+        const header = document.createElement("div");
+        header.className = "domain-header";
+        header.innerHTML = `
+          <div>
+            <span class="domain-step-tag">Paso ${domIdx + 1} de ${DOMAINS.length}</span>
+            <h2>${domain.title}</h2>
+          </div>
+          <span class="domain-counter" id="counter-${domain.id}">0 / ${domain.items.length} respondidas</span>
+        `;
+        section.appendChild(header);
+
+        domain.items.forEach(item => {
+          const card = document.createElement("div");
+          card.className = "question-card";
+          card.id = `q-card-${item.num}`;
+
+          const top = document.createElement("div");
+          top.className = "question-top";
+          top.innerHTML = `
+            <div>
+              <span class="question-status-badge" id="status-badge-${item.num}">Pendiente de responder</span>
+              <div class="question-text"><span class="q-num">Pregunta ${item.num} de 55:</span> ${item.text}</div>
+            </div>
+            <button type="button" class="help-toggle" aria-expanded="false" aria-controls="tip-${item.num}" title="Ver aclaración sencilla" onclick="toggleTip(${item.num}, this)">? Ayuda</button>
+          `;
+          card.appendChild(top);
+
+          const tip = document.createElement("div");
+          tip.className = "help-box";
+          tip.id = `tip-${item.num}`;
+          tip.textContent = item.tip;
+          card.appendChild(tip);
+
+          const opts = document.createElement("div");
+          opts.className = "score-options";
+          opts.setAttribute("role", "radiogroup");
+          opts.setAttribute("aria-label", `Opciones para pregunta ${item.num}`);
+
+          FULL_OPTIONS.forEach(opt => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "score-btn";
+            btn.id = `btn-${item.num}-${opt.val}`;
+            btn.setAttribute("role", "radio");
+            btn.setAttribute("aria-checked", "false");
+            btn.innerHTML = `
+              <span class="opt-badge badge-${opt.val}">${opt.val}</span>
+              <span class="opt-content">
+                <span class="opt-label">${opt.label}</span>
+                <span class="opt-dots" aria-hidden="true">${opt.dots}</span>
+              </span>
+              <span class="opt-check" aria-hidden="true">✓ Marcada</span>
+            `;
+            btn.onclick = () => selectAnswer(item.num, opt.val);
+            opts.appendChild(btn);
+          });
+          card.appendChild(opts);
+
+          if (item.num === 39) {
+            const special = document.createElement("div");
+            special.className = "p39-special";
+            special.innerHTML = `
+              <label class="checkbox-row">
+                <input type="checkbox" id="p39-na-check" onchange="toggleP39NA(this.checked)">
+                <span>No aplica / No tengo carné de conducir (excluir P39 del cálculo según protocolo oficial FUNCAP55)</span>
+              </label>
+              <label class="checkbox-row sub-checkbox">
+                <input type="checkbox" id="p39-med-check" onchange="p39MedicalInability = this.checked">
+                <span>Hacer constar en el informe que mis enfermedades actuales me impiden conducir o sacarme el carné</span>
+              </label>
+            `;
+            card.appendChild(special);
+          }
+
+          section.appendChild(card);
+        });
+
+        // Wizard Footer Navigation inside each Domain
+        const footerNav = document.createElement("div");
+        footerNav.className = "domain-footer-nav";
+        footerNav.id = `dom-nav-${domain.id}`;
+
+        const inlineWarn = document.createElement("div");
+        inlineWarn.className = "domain-warning-inline";
+        inlineWarn.id = `dom-warn-${domain.id}`;
+        footerNav.appendChild(inlineWarn);
+
+        const prevBtn = document.createElement("button");
+        prevBtn.type = "button";
+        prevBtn.className = "btn";
+        if (domIdx === 0) {
+          prevBtn.style.visibility = "hidden";
+        } else {
+          const prevDom = DOMAINS[domIdx - 1];
+          prevBtn.textContent = `← Volver al Bloque ${prevDom.id}`;
+          prevBtn.onclick = () => goToDomain(prevDom.id);
+        }
+        footerNav.appendChild(prevBtn);
+
+        if (domIdx < DOMAINS.length - 1) {
+          const nextDom = DOMAINS[domIdx + 1];
+          const nextBtn = document.createElement("button");
+          nextBtn.type = "button";
+          nextBtn.className = "btn btn-primary";
+          nextBtn.textContent = `Continuar al Bloque ${nextDom.id} (${domIdx + 2} de ${DOMAINS.length}) →`;
+          nextBtn.onclick = () => handleNextDomain(domain, nextDom.id);
+          footerNav.appendChild(nextBtn);
+        } else {
+          const finishBtn = document.createElement("button");
+          finishBtn.type = "button";
+          finishBtn.className = "btn btn-success";
+          finishBtn.textContent = "📊 Finalizar y generar informe PDF";
+          finishBtn.onclick = () => attemptGenerateReport();
+          footerNav.appendChild(finishBtn);
+        }
+
+        section.appendChild(footerNav);
+        container.appendChild(section);
+      });
+    }
+
+    function handleNextDomain(currentDom, nextDomId) {
+      const missingInDom = currentDom.items.filter(it => !isItemAnswered(it.num)).map(it => it.num);
+      const warnBox = document.getElementById(`dom-warn-${currentDom.id}`);
+
+      if (missingInDom.length > 0) {
+        missingInDom.forEach(num => {
+          document.getElementById(`q-card-${num}`).classList.add("unanswered-highlight");
+        });
+        const first = missingInDom[0];
+        warnBox.style.display = "block";
+        warnBox.innerHTML = `
+          Falta responder en este bloque: <strong>${missingInDom.map(n => "Pregunta " + n).join(", ")}</strong>.
+          <div style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 10px;">
+            <button type="button" class="btn" onclick="scrollToQuestion(${first})">Ir a la Pregunta ${first}</button>
+            <button type="button" class="btn" onclick="dismissWarnAndGo('${currentDom.id}', '${nextDomId}')">Seguir sin responder ahora →</button>
+          </div>
+        `;
+        scrollToQuestion(first);
+        return;
+      }
+
+      warnBox.style.display = "none";
+      goToDomain(nextDomId);
+    }
+
+    function dismissWarnAndGo(currId, nextId) {
+      document.getElementById(`dom-warn-${currId}`).style.display = "none";
+      goToDomain(nextId);
+    }
+
+    function toggleTip(num, btn) {
+      const box = document.getElementById(`tip-${num}`);
+      const isOpen = box.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(isOpen));
+    }
+
+    function selectAnswer(qNum, val) {
+      if (qNum === 39 && p39NotApplicable) {
+        return;
+      }
+      answers[qNum] = val;
+
+      for (let i = 0; i <= 6; i++) {
+        const b = document.getElementById(`btn-${qNum}-${i}`);
+        const selected = i === val;
+        b.classList.toggle("selected", selected);
+        b.setAttribute("aria-checked", String(selected));
+      }
+
+      const card = document.getElementById(`q-card-${qNum}`);
+      card.classList.remove("unanswered-highlight");
+      card.classList.add("answered-card");
+
+      const badge = document.getElementById(`status-badge-${qNum}`);
+      if (badge) {
+        badge.textContent = `✓ Respondida (Puntuación: ${val})`;
+      }
+
+      updateProgress();
+    }
+
+    function toggleP39NA(checked) {
+      p39NotApplicable = checked;
+      const card = document.getElementById("q-card-39");
+      const badge = document.getElementById("status-badge-39");
+
+      for (let i = 0; i <= 6; i++) {
+        const b = document.getElementById(`btn-39-${i}`);
+        b.classList.toggle("disabled-opt", checked);
+        if (checked) {
+          b.classList.remove("selected");
+          b.setAttribute("aria-checked", "false");
+        }
+      }
+      if (checked) {
+        answers[39] = null;
+        card.classList.remove("unanswered-highlight");
+        card.classList.add("answered-card");
+        if (badge) badge.textContent = "✓ Marcada como No aplica (Sin carné)";
+      } else {
+        delete answers[39];
+        card.classList.remove("answered-card");
+        if (badge) badge.textContent = "Pendiente de responder";
+      }
+      updateProgress();
+    }
+
+    function isItemAnswered(num) {
+      if (num === 39 && p39NotApplicable) return true;
+      return typeof answers[num] === "number";
+    }
+
+    function updateProgress() {
+      let totalAnswered = 0;
+      DOMAINS.forEach(dom => {
+        let domAnswered = 0;
+        dom.items.forEach(it => {
+          if (isItemAnswered(it.num)) {
+            domAnswered++;
+            totalAnswered++;
+          }
+        });
+        document.getElementById(`counter-${dom.id}`).textContent = `${domAnswered} / ${dom.items.length} respondidas`;
+        const pill = document.getElementById(`pill-${dom.id}`);
+        pill.classList.toggle("complete", domAnswered === dom.items.length);
+      });
+
+      document.getElementById("progress-text").textContent = `Respondidas: ${totalAnswered} / 55`;
+      const pct = Math.round((totalAnswered / 55) * 100);
+      document.getElementById("progress-fill").style.width = `${pct}%`;
+
+      if (totalAnswered > 0) {
+        window.onbeforeunload = function() {
+          return "Si abandona esta página perderá las respuestas introducidas.";
+        };
+      } else {
+        window.onbeforeunload = null;
+      }
+    }
+
+    function getUnansweredItems() {
+      const missing = [];
+      for (let i = 1; i <= 55; i++) {
+        if (!isItemAnswered(i)) missing.push(i);
+      }
+      return missing;
+    }
+
+    function attemptGenerateReport() {
+      const missing = getUnansweredItems();
+
+      if (missing.length > 0) {
+        missing.forEach(num => {
+          document.getElementById(`q-card-${num}`).classList.add("unanswered-highlight");
+        });
+        const first = missing[0];
+        const firstDom = DOMAINS.find(d => d.items.some(it => it.num === first));
+
+        if (viewMode === "wizard" && firstDom) {
+          goToDomain(firstDom.id);
+          const warnBox = document.getElementById(`dom-warn-${firstDom.id}`);
+          warnBox.style.display = "block";
+          warnBox.innerHTML = `
+            Aún quedan <strong>${missing.length} pregunta(s)</strong> sin responder en el cuestionario (${missing.slice(0, 8).map(n => "P" + n).join(", ")}${missing.length > 8 ? "..." : ""}).
+            <div style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 10px;">
+              <button type="button" class="btn" onclick="scrollToQuestion(${first})">Ir a la Pregunta ${first}</button>
+              <button type="button" class="btn" onclick="buildAndShowReport()">Generar informe igualmente (con las respondidas)</button>
+            </div>
+          `;
+          setTimeout(() => scrollToQuestion(first), 100);
+          return;
+        }
+
+        const valBox = document.getElementById("validation-msg");
+        valBox.style.display = "block";
+        valBox.innerHTML = `
+          <strong>Faltan ${missing.length} pregunta(s) por responder:</strong> ${missing.map(n => "P" + n).join(", ")}.
+          <div style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 10px;">
+            <button type="button" class="btn" onclick="scrollToQuestion(${first})">Ir a la primera sin responder (P${first})</button>
+            <button type="button" class="btn" onclick="buildAndShowReport()">Generar informe de todos modos</button>
+          </div>
+        `;
+        scrollToQuestion(first);
+        return;
+      }
+
+      document.getElementById("validation-msg").style.display = "none";
+      buildAndShowReport();
+    }
+
+    function scrollToQuestion(num) {
+      const el = document.getElementById(`q-card-${num}`);
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+
+    function classifyScore(score) {
+      if (score === null || isNaN(score)) {
+        return { label: "Sin datos", cls: "grade-moderate", desc: "No evaluado" };
+      }
+      if (score < 1.0) {
+        return { label: "Limitación muy grave", cls: "grade-severe", desc: "Confinamiento en cama casi permanente; dependencia para cuidados básicos." };
+      }
+      if (score < 1.5) {
+        return { label: "Limitación grave", cls: "grade-severe", desc: "Confinamiento domiciliario predominante; salidas excepcionales con recaída de días." };
+      }
+      if (score < 2.5) {
+        return { label: "Limitación moderada-grave", cls: "grade-mod-severe", desc: "Autonomía domiciliaria parcial en dosis breves; marcada intolerancia al esfuerzo sostenido." };
+      }
+      if (score < 4.0) {
+        return { label: "Limitación moderada", cls: "grade-moderate", desc: "Actividades diarias asumibles mediante planificación estricta y descansos frecuentes." };
+      }
+      if (score < 5.0) {
+        return { label: "Limitación leve", cls: "grade-mild", desc: "Funcionalidad cotidiana conservada con restricción ante esfuerzos físicos o mentales intensos." };
+      }
+      return { label: "Limitación mínima / normal", cls: "grade-mild", desc: "Sin impacto significativo del esfuerzo sobre la sintomatología basal." };
+    }
+
+    function fmtNum(val) {
+      if (val === null || isNaN(val)) return "—";
+      return val.toFixed(2).replace(".", ",");
+    }
+
+    function formatDateES(isoStr) {
+      if (!isoStr) return "____ / ____ / ________";
+      const parts = isoStr.split("-");
+      if (parts.length !== 3) return isoStr;
+      const months = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+      const mIdx = parseInt(parts[1], 10) - 1;
+      return `${parseInt(parts[2], 10)} de ${months[mIdx] || parts[1]} de ${parts[0]}`;
+    }
+
+    function escapeHTML(str) {
+      return str.replace(/[&<>"']/g, function(m) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m];
+      });
+    }
+
+    function buildAndShowReport() {
+      const patientNameRaw = document.getElementById("patient-name").value.trim();
+      const patientDisplay = patientNameRaw ? escapeHTML(patientNameRaw) : "________________________________________";
+      const evalDateDisplay = formatDateES(document.getElementById("eval-date").value);
+      const contextDisplay = escapeHTML(document.getElementById("eval-context").value);
+
+      let totalSum = 0;
+      let totalApplicableCount = 0;
+
+      const domainResults = DOMAINS.map(dom => {
+        let sum = 0;
+        let count = 0;
+        dom.items.forEach(it => {
+          if (it.num === 39 && p39NotApplicable) {
+            return;
+          }
+          if (typeof answers[it.num] === "number") {
+            sum += answers[it.num];
+            count++;
+          }
+        });
+        totalSum += sum;
+        totalApplicableCount += count;
+        const mean = count > 0 ? sum / count : null;
+        return {
+          id: dom.id,
+          title: dom.title.replace(/^Bloque\s+/, "Dominio "),
+          totalItems: dom.items.length,
+          applicableCount: count,
+          sum,
+          mean,
+          grade: classifyScore(mean)
+        };
+      });
+
+      const domF = domainResults.find(d => d.id === "F");
+      let domFRawMean = domF.mean;
+      let globalRawMean = totalApplicableCount > 0 ? totalSum / totalApplicableCount : null;
+
+      if (p39NotApplicable) {
+        domFRawMean = domF.sum / (domF.applicableCount + 1);
+        globalRawMean = totalSum / (totalApplicableCount + 1);
+      }
+
+      const globalAdjMean = totalApplicableCount > 0 ? totalSum / totalApplicableCount : null;
+      const globalGrade = classifyScore(globalAdjMean);
+
+      const svgChart = buildSVGChart(domainResults, globalAdjMean);
+      const narrativeHTML = buildClinicalNarrative(domainResults, globalAdjMean, globalRawMean, globalGrade, totalApplicableCount);
+
+      let html = `
+        <div class="rep-header">
+          <div>
+            <div class="rep-tag">Evaluación Estandarizada de Capacidad Funcional</div>
+            <h1>INFORME CLÍNICO — CUESTIONARIO FUNCAP55</h1>
+          </div>
+          <div style="text-align: right; font-size: 0.88rem; color: #475569;">
+            <strong>Escala:</strong> 0,00 a 6,00 puntos<br>
+            <strong>Referencia:</strong> Sommerfelt et al. (2023, 2024)
+          </div>
+        </div>
+
+        <div class="rep-patient-box">
+          <div><strong>Paciente / Evaluado/a:</strong> ${patientDisplay}</div>
+          <div><strong>Fecha de evaluación:</strong> ${evalDateDisplay}</div>
+          <div><strong>Modalidad:</strong> ${contextDisplay}</div>
+          <div><strong>Ítems computados:</strong> ${totalApplicableCount} de 55${p39NotApplicable ? " (P39 excluido por protocolo)" : ""}</div>
+        </div>
+
+        <div class="rep-summary-cards">
+          <div class="rep-kpi">
+            <div class="rep-kpi-label">Puntuación Global FUNCAP55 ${p39NotApplicable ? "(Ajustada)" : ""}</div>
+            <div class="rep-kpi-value">${fmtNum(globalAdjMean)} <span style="font-size: 1rem; font-weight: 500; color: #475569;">/ 6,00</span></div>
+            <span class="rep-kpi-grade ${globalGrade.cls}">${globalGrade.label}</span>
+            <div style="font-size: 0.84rem; color: #475569; margin-top: 6px;">Suma: ${totalSum} pts sobre ${totalApplicableCount} ítems aplicables.</div>
+          </div>
+          ${p39NotApplicable ? `
+          <div class="rep-kpi" style="border-left-color: #64748b;">
+            <div class="rep-kpi-label">Puntuación Global Bruta (55 ítems)</div>
+            <div class="rep-kpi-value" style="color: #334155;">${fmtNum(globalRawMean)} <span style="font-size: 1rem; font-weight: 500; color: #475569;">/ 6,00</span></div>
+            <span class="rep-kpi-grade ${classifyScore(globalRawMean).cls}">${classifyScore(globalRawMean).label}</span>
+            <div style="font-size: 0.84rem; color: #475569; margin-top: 6px;">Computando P39 (conducción) = 0 sobre el total de 55 ítems.</div>
+          </div>` : `
+          <div class="rep-kpi" style="border-left-color: #64748b;">
+            <div class="rep-kpi-label">Orientación Funcional del Tramo</div>
+            <div style="font-size: 0.94rem; color: #1e293b; margin-top: 6px;">${globalGrade.desc}</div>
+          </div>`}
+        </div>
+
+        ${p39NotApplicable ? `
+        <div style="background: #fffbeb; border: 1px solid #fcd34d; border-radius: 6px; padding: 10px 14px; margin-bottom: 18px; font-size: 0.88rem;">
+          <strong>Nota metodológica sobre P39 (Conducción de vehículos):</strong> El ítem P39 figura como <em>No aplica / Sin permiso de conducir</em> y se excluye del denominador siguiendo el protocolo oficial del FUNCAP55 (Dominio F ajustado: <strong>${fmtNum(domF.mean)}</strong>; Dominio F bruto con P39=0: <strong>${fmtNum(domFRawMean)}</strong>).
+          ${p39MedicalInability ? " Asimismo, se hace constar expresamente que el estado clínico y las patologías actuales del/de la paciente le impiden conducir o afrontar la obtención del permiso." : ""}
+        </div>` : ""}
+
+        <h2 class="rep-section-title">1. Resultados por Dominio Funcional</h2>
+        <table class="rep-table">
+          <thead>
+            <tr>
+              <th>Dominio funcional</th>
+              <th class="num-col">Ítems</th>
+              <th class="num-col">Suma</th>
+              <th class="num-col">Media (0–6)</th>
+              <th>Grado de limitación</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${domainResults.map(d => `
+              <tr>
+                <td><strong>${d.title}</strong>${d.id === "F" && p39NotApplicable ? " <em>(ajustada sin P39)</em>" : ""}</td>
+                <td class="num-col">${d.applicableCount}</td>
+                <td class="num-col">${d.sum}</td>
+                <td class="num-col"><strong>${fmtNum(d.mean)}</strong></td>
+                <td><span class="rep-kpi-grade ${d.grade.cls}">${d.grade.label}</span></td>
+              </tr>
+              ${d.id === "F" && p39NotApplicable ? `
+              <tr style="background: #f8fafc; color: #475569;">
+                <td><em>Dominio F: Actividades fuera de casa (bruta con P39 = 0)</em></td>
+                <td class="num-col">7</td>
+                <td class="num-col">${d.sum}</td>
+                <td class="num-col">${fmtNum(domFRawMean)}</td>
+                <td>${classifyScore(domFRawMean).label}</td>
+              </tr>` : ""}
+            `).join("")}
+            <tr style="background: #eff6ff;">
+              <td><strong>PUNTUACIÓN GLOBAL FUNCAP55</strong></td>
+              <td class="num-col"><strong>${totalApplicableCount}</strong></td>
+              <td class="num-col"><strong>${totalSum}</strong></td>
+              <td class="num-col"><strong>${fmtNum(globalAdjMean)}</strong></td>
+              <td><span class="rep-kpi-grade ${globalGrade.cls}">${globalGrade.label}</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 class="rep-section-title">2. Perfil Visual por Dominios</h2>
+        <div style="margin: 12px 0 20px; text-align: center;">
+          ${svgChart}
+        </div>
+
+        <h2 class="rep-section-title">3. Valoración Clínico-Funcional Automatizada</h2>
+        <div class="rep-narrative">
+          ${narrativeHTML}
+        </div>
+
+        <h2 class="rep-section-title">4. Baremación y Referencia Científica del Instrumento</h2>
+        <p style="font-size: 0.88rem; margin: 0 0 10px;">
+          El <strong>FUNCAP55</strong> (Sommerfelt, Schei &amp; Angelsen, <em>Journal of Translational Medicine</em>, 2023; 2024) mide la capacidad funcional real ponderando el impacto del <strong>malestar post-esfuerzo (PEM)</strong>. Cada ítem se puntúa de <strong>0</strong> (<em>no puedo hacerlo en absoluto</em>) a <strong>6</strong> (<em>sin ningún problema ni limitación</em>).
+        </p>
+        <table class="rep-table" style="font-size: 0.85rem;">
+          <thead>
+            <tr>
+              <th>Horquilla media</th>
+              <th>Grado de afectación</th>
+              <th>Significado clínico orientativo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>0,00 – 0,99</td><td><strong>Limitación muy grave</strong></td><td>Confinamiento en cama casi permanente; dependencia para cuidados básicos.</td></tr>
+            <tr><td>1,00 – 1,49</td><td><strong>Limitación grave</strong></td><td>Confinamiento domiciliario predominante; salidas excepcionales con recaída de días.</td></tr>
+            <tr><td>1,50 – 2,49</td><td><strong>Limitación moderada-grave</strong></td><td>Autonomía domiciliaria parcial en dosis breves; marcada intolerancia al esfuerzo sostenido.</td></tr>
+            <tr><td>2,50 – 3,99</td><td><strong>Limitación moderada</strong></td><td>Actividades diarias asumibles mediante planificación estricta y descansos frecuentes.</td></tr>
+            <tr><td>4,00 – 4,99</td><td><strong>Limitación leve</strong></td><td>Funcionalidad cotidiana conservada con restricción ante esfuerzos físicos o mentales intensos.</td></tr>
+            <tr><td>5,00 – 6,00</td><td><strong>Limitación mínima / normal</strong></td><td>Sin impacto significativo del esfuerzo sobre la sintomatología basal.</td></tr>
+          </tbody>
+        </table>
+
+        <h2 class="rep-section-title">5. Anexo: Registro Detallado Ítem por Ítem (P1–P55)</h2>
+        <div class="rep-items-grid">
+          ${DOMAINS.map(dom => {
+            const res = domainResults.find(r => r.id === dom.id);
+            const chips = dom.items.map(it => {
+              let valStr = "—";
+              if (it.num === 39 && p39NotApplicable) {
+                valStr = "N/A";
+              } else if (typeof answers[it.num] === "number") {
+                valStr = String(answers[it.num]);
+              }
+              return `<span class="rep-item-chip"><strong>P${it.num}:</strong> ${valStr}</span>`;
+            }).join("");
+            return `
+              <div class="rep-domain-items">
+                <h4>${res.title} — Suma: ${res.sum} | Media: ${fmtNum(res.mean)}</h4>
+                <div>${chips}</div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+
+        <div class="rep-footer">
+          <strong>Fuentes científicas y propiedad intelectual:</strong> Sommerfelt, K., Schei, T., &amp; Angelsen, A. (2023). <em>Development and validation of a new tool to assess functional capacity in myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS): FUNCAP55 and FUNCAP27</em>. J. Transl. Med., 21, 764 (DOI: 10.1186/s12967-023-04615-w) &amp; Sommerfelt et al. (2024), J. Transl. Med., 22, 421 (DOI: 10.1186/s12967-024-05226-3). Instrumento original publicado bajo licencia Creative Commons CC BY 4.0. Esta aplicación es una implementación técnica gratuita, sin ánimo de lucro y 100 % local (sin transmisión ni almacenamiento de datos).
+        </div>
+      `;
+
+      document.getElementById("report-content").innerHTML = html;
+      document.getElementById("form-view").style.display = "none";
+      document.getElementById("sticky-bar").style.display = "none";
+      document.getElementById("report-view").style.display = "block";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function buildSVGChart(domainResults, globalMean) {
+      const width = 760;
+      const rowHeight = 36;
+      const topPad = 24;
+      const bottomPad = 36;
+      const leftPad = 250;
+      const rightPad = 65;
+      const plotWidth = width - leftPad - rightPad;
+      const height = topPad + domainResults.length * rowHeight + bottomPad;
+
+      let bars = "";
+      domainResults.forEach((d, idx) => {
+        const y = topPad + idx * rowHeight;
+        const val = d.mean !== null ? d.mean : 0;
+        const barW = Math.max(2, (val / 6) * plotWidth);
+        let fill = "#15803d";
+        if (val < 1.5) fill = "#b91c1c";
+        else if (val < 2.5) fill = "#c2410c";
+        else if (val < 4.0) fill = "#b45309";
+
+        const shortName = d.title.replace(/^Dominio\s+/, "");
+        bars += `
+          <text x="${leftPad - 10}" y="${y + 20}" text-anchor="end" font-size="12.5" font-weight="600" fill="#1e293b">${escapeHTML(shortName)}</text>
+          <rect x="${leftPad}" y="${y + 5}" width="${plotWidth}" height="22" rx="4" fill="#f1f5f9"/>
+          <rect x="${leftPad}" y="${y + 5}" width="${barW.toFixed(1)}" height="22" rx="4" fill="${fill}"/>
+          <text x="${leftPad + barW + 8}" y="${y + 20}" font-size="12.5" font-weight="700" fill="#0f172a">${fmtNum(d.mean)}</text>
+        `;
+      });
+
+      let gridLines = "";
+      for (let t = 0; t <= 6; t++) {
+        const x = leftPad + (t / 6) * plotWidth;
+        gridLines += `
+          <line x1="${x.toFixed(1)}" y1="${topPad - 4}" x2="${x.toFixed(1)}" y2="${height - bottomPad + 4}" stroke="#cbd5e1" stroke-dasharray="${t === 0 ? "none" : "3,3"}" stroke-width="1"/>
+          <text x="${x.toFixed(1)}" y="${height - 14}" text-anchor="middle" font-size="12" fill="#475569">${t},0</text>
+        `;
+      }
+
+      let refLine = "";
+      if (globalMean !== null && !isNaN(globalMean)) {
+        const gx = leftPad + (globalMean / 6) * plotWidth;
+        refLine = `
+          <line x1="${gx.toFixed(1)}" y1="${topPad - 8}" x2="${gx.toFixed(1)}" y2="${height - bottomPad + 6}" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="5,3"/>
+          <text x="${gx.toFixed(1)}" y="13" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">Media global: ${fmtNum(globalMean)}</text>
+        `;
+      }
+
+      return `
+        <svg viewBox="0 0 ${width} ${height}" width="100%" style="max-width: 760px; height: auto; border: 1px solid #e2e8f0; border-radius: 8px; background: #ffffff;" role="img" aria-label="Gráfico de barras de puntuaciones medias por dominio FUNCAP55">
+          ${gridLines}
+          ${bars}
+          ${refLine}
+        </svg>
+      `;
+    }
+
+    function buildClinicalNarrative(domainResults, globalAdjMean, globalRawMean, globalGrade, applicableCount) {
+      if (applicableCount === 0 || globalAdjMean === null) {
+        return "<p>No se han registrado suficientes ítems para generar una valoración funcional.</p>";
+      }
+
+      const validDomains = domainResults.filter(d => d.mean !== null);
+      const sortedDesc = [...validDomains].sort((a, b) => b.mean - a.mean);
+      const best = sortedDesc[0];
+      const worst = sortedDesc[sortedDesc.length - 1];
+      const severeDomains = validDomains.filter(d => d.mean < 1.5);
+
+      const domA = domainResults.find(d => d.id === "A");
+      const domC = domainResults.find(d => d.id === "C");
+      const domD = domainResults.find(d => d.id === "D");
+      const domF = domainResults.find(d => d.id === "F");
+      const domH = domainResults.find(d => d.id === "H");
+
+      let p1 = `<p><strong>1. Valoración global:</strong> La puntuación media obtenida en el cuestionario FUNCAP55 es de <strong>${fmtNum(globalAdjMean)} / 6,00</strong>${p39NotApplicable ? ` (<strong>${fmtNum(globalRawMean)} / 6,00</strong> en cómputo bruto de 55 ítems)` : ""}, situándose en el rango de <strong>${globalGrade.label.toLowerCase()}</strong>. ${globalGrade.desc}</p>`;
+
+      let p2 = `<p><strong>2. Distribución por áreas funcionales:</strong> El área con mayor reserva funcional relativa corresponde a <strong>${best.title}</strong> (media: <strong>${fmtNum(best.mean)}</strong>), mientras que la mayor restricción se observa en <strong>${worst.title}</strong> (media: <strong>${fmtNum(worst.mean)}</strong>). `;
+      if (severeDomains.length > 0) {
+        p2 += `Presenta afectación en rango <strong>grave (&lt; 1,50)</strong> en ${severeDomains.length} dominio(s): ${severeDomains.map(d => `<strong>${d.title}</strong> (${fmtNum(d.mean)})`).join(", ")}, donde las actividades desencadenan habitualmente empeoramiento sintomático prolongado durante días.</p>`;
+      } else {
+        p2 += `Ningún dominio desciende por debajo del umbral de afectación grave (&lt; 1,50), aunque persiste la necesidad de dosificación energética para evitar recaídas.</p>`;
+      }
+
+      let p3 = "";
+      if (domA && domD && domA.mean !== null && domD.mean !== null && (domA.mean - domD.mean) >= 1.2) {
+        p3 = `<p><strong>3. Gradiente postural e intolerancia ortostática:</strong> Se aprecia una marcada caída funcional entre las actividades realizadas en decúbito o con apoyo dorsal (<strong>Dominio A: ${fmtNum(domA.mean)}</strong>) y aquellas que exigen bipedestación o esfuerzo físico doméstico (<strong>Dominio D: ${fmtNum(domD.mean)}</strong>${domC && domC.mean !== null ? `; <strong>Dominio C: ${fmtNum(domC.mean)}</strong>` : ""}), patrón característico de intolerancia ortostática y baja tolerancia a la carga física contra la gravedad.</p>`;
+      } else if (domF && domF.mean !== null && domF.mean < 2.0) {
+        p3 = `<p><strong>3. Restricción en movilidad exterior:</strong> Las actividades fuera del domicilio (<strong>Dominio F: ${fmtNum(domF.mean)}</strong>) constituyen un limitante relevante debido a la suma de desplazamiento, tiempos de espera y sobrecarga sensorial ambiental.</p>`;
+      }
+
+      let p4 = "";
+      const p48 = answers[48];
+      const p54 = answers[54];
+      const p55 = answers[55];
+      if (domH && domH.mean !== null) {
+        p4 = `<p><strong>${p3 ? "4" : "3"}. Rendimiento cognitivo y sostenibilidad mental:</strong> El dominio de concentración y cognición registra una media de <strong>${fmtNum(domH.mean)}</strong>. `;
+        if (typeof p48 === "number" && typeof p54 === "number" && typeof p55 === "number" && (p48 - p55) >= 2) {
+          p4 += `Aunque conserva capacidad para tareas breves en entorno controlado (como lectura corta: <strong>${p48}/6</strong>), el rendimiento cae de forma pronunciada ante concentración sostenida de una hora (<strong>${p54}/6</strong>) o actividad mental exigente de media jornada (<strong>${p55}/6</strong>), evidenciando alta fatigabilidad cognitiva ante demandas continuadas.</p>`;
+        } else {
+          p4 += `Las tareas cognitivas requieren fraccionamiento y pausas de recuperación proporcionales a su duración y complejidad.</p>`;
+        }
+      }
+
+      return p1 + p2 + p3 + p4;
+    }
+
+    function backToForm() {
+      document.getElementById("report-view").style.display = "none";
+      document.getElementById("form-view").style.display = "block";
+      document.getElementById("sticky-bar").style.display = "block";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function resetAll() {
+      const hasAny = Object.keys(answers).length > 0 || document.getElementById("patient-name").value.trim() !== "";
+      if (hasAny && !confirm("¿Seguro que desea borrar todas las respuestas actuales para empezar de cero?")) {
+        return;
+      }
+      for (const k in answers) {
+        delete answers[k];
+      }
+      p39NotApplicable = false;
+      p39MedicalInability = false;
+      currentDomainIndex = 0;
+      document.getElementById("patient-name").value = "";
+      document.getElementById("validation-msg").style.display = "none";
+      window.onbeforeunload = null;
+
+      renderQuestions();
+      applyViewMode();
+      updateProgress();
+      backToForm();
+    }
+
+    function openModal(id) {
+      document.getElementById(id).classList.add("open");
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    document.querySelectorAll(".modal-backdrop").forEach(backdrop => {
+      backdrop.addEventListener("click", function(e) {
+        if (e.target === backdrop) {
+          backdrop.classList.remove("open");
+        }
+      });
+    });
+
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape") {
+        document.querySelectorAll(".modal-backdrop.open").forEach(m => m.classList.remove("open"));
+      }
+    });
+
+    init();
+  </script>
+</body>
+</html>
